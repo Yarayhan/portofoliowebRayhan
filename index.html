@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rayhan Ramadhan | Portfolio</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;800&family=Playfair+Display:ital,wght@0,600;1,700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <style>
+        body { 
+            font-family: 'Plus Jakarta Sans', sans-serif; 
+            background-color: #ffffff; 
+            color: #000000; 
+            overflow-x: hidden;
+        }
+        .serif { font-family: 'Playfair Display', serif; }
+        .number-label { font-size: 12px; font-weight: 400; color: #000; }
+        
+        #lightbox {
+            display: none;
+            position: fixed;
+            z-index: 9999;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(255, 255, 255, 0.98);
+            align-items: center;
+            justify-content: center;
+            cursor: zoom-out;
+            padding: 20px;
+        }
+        #lightbox img {
+            max-width: 100%;
+            max-height: 85vh;
+            object-fit: contain;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+            border-radius: 8px;
+        }
+
+        .foto-produk {
+            width: 100%;
+            max-width: 420px;
+            height: auto;
+            border-radius: 12px;
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            display: block;
+            cursor: zoom-in;
+        }
+
+        .foto-produk:hover {
+            transform: scale(1.02) translateY(-5px);
+        }
+
+        .gallery-container {
+            cursor: pointer;
+            overflow: hidden;
+            border-radius: 8px;
+        }
+        .gallery-img { transition: transform 0.8s ease; }
+        .gallery-container:hover .gallery-img { transform: scale(1.1); }
+
+        @media (max-width: 768px) {
+            .text-huge { font-size: 3.5rem !important; line-height: 1; }
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <div id="lightbox" onclick="this.style.display='none'">
+        <img id="lightbox-img" src="" alt="Full Preview">
+        <p class="absolute bottom-10 text-[10px] tracking-widest uppercase font-bold text-gray-400">Click anywhere to close</p>
+    </div>
+
+    <section class="min-h-screen flex flex-col items-center justify-center p-6 md:p-10 relative text-center">
+        <h1 class="text-5xl md:text-9xl font-extrabold tracking-tighter mb-8 md:mb-10 uppercase text-huge" data-aos="fade-up">PORTFOLIO</h1>
+        <div class="mb-8 md:mb-10 w-full flex justify-center" data-aos="zoom-in" data-aos-delay="100">
+            <img src="wa9.jpeg" class="foto-produk shadow-2xl" onclick="openLightbox(this.src)">
+        </div>
+        <h2 class="text-4xl md:text-8xl serif italic mb-4 leading-tight" data-aos="fade-up" data-aos-delay="200">Rayhan Ramadhan</h2>
+        <p class="text-[9px] md:text-[10px] tracking-[0.3em] md:tracking-[0.4em] uppercase font-bold text-gray-400">UI/UX & Visual Designer</p>
+    </section>
+
+    <section class="py-16 md:py-32 px-6 md:px-10 max-w-5xl mx-auto relative">
+        <div class="flex justify-between items-start mb-12">
+            <h2 class="text-3xl md:text-5xl font-extrabold leading-none uppercase">A LITTLE <br> ABOUT <br> ME</h2>
+            <span class="number-label">02</span>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+            <div class="space-y-6 text-sm md:text-base leading-relaxed text-gray-700" data-aos="fade-right">
+                <p>I am a graduate of SMK Hangtuah 1 Jakarta, majoring in Software Engineering (RPL). I specialize in bridging technical web development with modern visual aesthetics.</p>
+                <p>My focus is on creating intuitive digital experiences through thoughtful UI/UX design and communicative graphic visuals.</p>
+            </div>
+            <div class="relative flex flex-col items-center md:items-end">
+                <img src="wa5.jpeg" class="w-full md:w-64 h-44 md:h-56 object-cover rounded-lg shadow-lg mb-6 cursor-pointer transition hover:scale-105" data-aos="fade-left" onclick="openLightbox(this.src)">
+                <img src="wa2.jpeg" class="hidden md:block w-60 h-40 object-cover rotate-6 absolute -bottom-10 left-0 shadow-2xl border-4 border-white rounded-sm cursor-pointer hover:rotate-0 transition" onclick="openLightbox(this.src)">
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 md:py-40 px-6 md:px-10 max-w-5xl mx-auto relative">
+        <div class="flex justify-between items-start mb-12">
+            <h2 class="text-3xl md:text-5xl font-extrabold leading-none uppercase">SKILLS & <br> EXPERTISE</h2>
+            <span class="number-label">04</span>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+            <div class="overflow-hidden rounded-2xl shadow-xl" data-aos="zoom-in">
+                <img src="wa10.jpeg" class="w-full hover:scale-105 transition duration-700 cursor-zoom-in" onclick="openLightbox(this.src)">
+            </div>
+            <div class="space-y-4">
+                <h3 class="text-lg md:text-xl font-bold uppercase tracking-wider">UI/UX & Creative Tech</h3>
+                <ul class="space-y-3 md:space-y-4 text-sm md:text-base">
+                    <li class="flex items-center gap-3"> <span class="w-2 h-2 bg-black rounded-full"></span> User Interface (UI) Design</li>
+                    <li class="flex items-center gap-3"> <span class="w-2 h-2 bg-black rounded-full"></span> User Experience (UX) Research</li>
+                    <li class="flex items-center gap-3"> <span class="w-2 h-2 bg-black rounded-full"></span> Web Development (PHP, MySQL)</li>
+                    <li class="flex items-center gap-3"> <span class="w-2 h-2 bg-black rounded-full"></span> Visual Content Creation</li>
+                    <li class="flex items-center gap-3"> <span class="w-2 h-2 bg-black rounded-full"></span> Digital Marketing Asset</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 md:py-32 px-6 md:px-10 max-w-6xl mx-auto relative text-center">
+        <span class="number-label block mb-4">05</span>
+        <h2 class="text-4xl md:text-6xl serif italic mb-12">Visual & UI Design</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8">
+            
+            <div class="group space-y-4 text-left" onclick="openLightbox('chatfood.png')">
+                <div class="gallery-container shadow-lg"><img src="chatfood.png" class="gallery-img w-full aspect-[3/4] object-cover"></div>
+                <h4 class="font-bold text-sm uppercase">ChatFood App</h4>
+                <p class="text-[10px] text-gray-500 uppercase tracking-widest">Mobile UI/UX Design</p>
+            </div>
+
+            <div class="group space-y-4 text-left" onclick="openLightbox('satu.png')">
+                <div class="gallery-container shadow-lg"><img src="satu.png" class="gallery-img w-full aspect-[3/4] object-cover"></div>
+                <h4 class="font-bold text-sm uppercase">Naninu Guitar</h4>
+                <p class="text-[10px] text-gray-500 uppercase tracking-widest">Digital Poster</p>
+            </div>
+
+            <div class="group space-y-4 text-left" onclick="openLightbox('Desktop - 4.jpg')">
+                <div class="gallery-container shadow-lg"><img src="Desktop - 4.jpg" class="gallery-img w-full aspect-[3/4] object-cover"></div>
+                <h4 class="font-bold text-sm uppercase">Resepin Hub</h4>
+                <p class="text-[10px] text-gray-500 uppercase tracking-widest">Web Interface</p>
+            </div>
+
+            <div class="group space-y-4 text-left" onclick="openLightbox('Instagram post - 1.png')">
+                <div class="gallery-container shadow-lg"><img src="Instagram post - 1.png" class="gallery-img w-full aspect-[3/4] object-cover"></div>
+                <h4 class="font-bold text-sm uppercase">Flower Bouquet</h4>
+                <p class="text-[10px] text-gray-500 uppercase tracking-widest">Visual Content</p>
+            </div>
+            
+        </div>
+    </section>
+
+    <section class="py-16 md:py-32 px-6 md:px-10 max-w-6xl mx-auto relative">
+        <div class="flex justify-between items-start mb-12">
+            <h2 class="text-3xl md:text-5xl font-extrabold leading-none uppercase">WEB <br> DEVELOPMENT <br> PROJECTS</h2>
+            <span class="number-label">06</span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-12">
+            <div class="space-y-4" data-aos="fade-up">
+                <div class="rounded-xl overflow-hidden shadow-2xl bg-black aspect-video">
+                    <video class="w-full h-full object-cover" autoplay muted loop playsinline>
+                        <source src="website kayu.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div>
+                    <h4 class="font-bold text-lg md:text-xl uppercase tracking-tight">PD. Arus Usama Digital Catalog</h4>
+                    <p class="text-xs text-gray-400 mt-2 leading-relaxed">A digital product catalog for wood materials with integrated filters and WhatsApp ordering system.</p>
+                </div>
+            </div>
+
+            <div class="space-y-4" data-aos="fade-up" data-aos-delay="200">
+                <div class="rounded-xl overflow-hidden shadow-2xl bg-black aspect-video">
+                    <video class="w-full h-full object-cover" autoplay muted loop playsinline>
+                        <source src="website ujian.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div>
+                    <h4 class="font-bold text-lg md:text-xl uppercase tracking-tight">Online Exam System</h4>
+                    <p class="text-[10px] text-gray-500 uppercase tracking-widest font-medium italic mb-2 block">Internship @ PT Kreasindo Buana Abadi</p>
+                    <p class="text-xs text-gray-400 leading-relaxed">Developed a web-based exam system using PHP and MySQL database.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 md:py-32 px-6 md:px-10 max-w-5xl mx-auto relative">
+        <div class="flex flex-col md:flex-row justify-between items-start mb-10 gap-6">
+            <div>
+                <p class="text-xs mb-4 font-bold uppercase tracking-widest">Rayhan Ramadhan</p>
+                <h2 class="text-4xl md:text-7xl font-extrabold leading-none uppercase">LET'S <br class="hidden md:block"> COLLABORATE</h2>
+            </div>
+            <span class="number-label">08</span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 mt-12 items-start">
+            <div class="space-y-8" data-aos="fade-right">
+                <div>
+                    <h4 class="text-[10px] uppercase tracking-[0.3em] font-bold text-gray-400 mb-2">Location</h4>
+                    <p class="text-lg md:text-2xl serif italic leading-snug">Jakarta Utara, Indonesia</p>
+                </div>
+                <div class="space-y-6">
+                    <div>
+                        <h4 class="text-[10px] uppercase tracking-[0.3em] font-bold text-gray-400 mb-2">Phone</h4>
+                        <p class="text-xl md:text-3xl font-bold">0821 2360 2574</p>
+                    </div>
+                    <div>
+                        <h4 class="text-[10px] uppercase tracking-[0.3em] font-bold text-gray-400 mb-2">Email</h4>
+                        <a href="mailto:rayhanramadhannn7@gmail.com" class="text-base md:text-xl serif italic underline hover:text-gray-400 transition break-all">rayhanramadhannn7@gmail.com</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="flex justify-center md:justify-end" data-aos="fade-up">
+                <img src="wa7.jpeg" class="foto-produk shadow-2xl" onclick="openLightbox(this.src)">
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-10 text-center border-t border-gray-100">
+        <p class="text-[9px] md:text-[10px] uppercase tracking-[0.5em] text-gray-400">&copy; 2026 Rayhan Ramadhan</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Initialize Animations
+        AOS.init({ duration: 1000, once: true });
+
+        // Lightbox Function
+        function openLightbox(src) {
+            const lightbox = document.getElementById('lightbox');
+            const lightboxImg = document.getElementById('lightbox-img');
+            lightboxImg.src = src;
+            lightbox.style.display = 'flex';
+        }
+    </script>
+</body>
+</html>
